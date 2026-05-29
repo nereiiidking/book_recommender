@@ -1,0 +1,28 @@
+Technical requirements for building the model and recommendation logic focus heavily on Natural Language Processing (NLP) and core recommendation strategies. The evaluation criteria explicitly emphasize that the project is not about using the most complex model, but rather about deeply understanding, correctly implementing, and justifying your technical choices.  
+
+1. The Core Modeling Pipeline
+- Follow a clear end-to-end mathematical and text processing pipeline that you can fully explain:  
+    - Text Cleaning & Preprocessing: Modifying raw text fields into a clean format. You must be able to justify what steps you performed and why.  
+    - Tokenization: Segmenting the cleaned text into individual units (tokens).  
+    -Representation Method: Transforming text tokens into numerical vectors. You are expected to show understanding of NLP representations, 
+        moving from traditional concepts to advanced deep learning methods: Bag of Words (BoW) structures.  Pretrained Embeddings / LLM concepts (such as using Sentence Transformers or LLM embeddings).  
+    - Similarity Computation: Computing distances between vectors to judge how alike two books are. The document explicitly requires understanding metrics like Cosine Similarity.  
+    - Ranking Logic: Translating similarity scores into a sorted list of final recommendations for the user.  
+
+2. Modeling Approaches permitted
+- Content-Based Recommendation: Leveraging textual metadata columns provided in the books.csv dataset, 
+    such as Title, Description, Categories, and Authors.  
+- Mapping these textual properties to vectors (using BoW or Deep Learning embeddings) and 
+    calculating similarity matrices against user queries or a target book.  
+- Hybrid Approaches (Highly Encouraged for Feature Engineering): Combining the core text similarity vectors with numerical metadata metrics.  
+- You can integrate elements like Average Ratings, Popularity (via ratings_count), Year of Publication, 
+    or engineered features to adjust or filter the textual recommendation scores.  
+
+3. Conceptual Requirements and Technical Constraints
+- Justification of Variables: You can use all columns or a specific subset, but you must mathematically or logically 
+    justify why each field or column was chosen to be a part of your model's inputs.  
+
+1.show how you compute the user query and the book embeddings
+2.you can use LLM for other functionalities and not 
+3.how do you use this information from the user input
+4. what is the flow of events from UI to the backend 

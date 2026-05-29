@@ -1,0 +1,7 @@
+.venv/
+venv/
+dataset/
+*.csv
+__pycache__/
+.DS_Store
+
